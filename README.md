@@ -1,4 +1,4 @@
-[![Terraform Version](https://img.shields.io/badge/terraform-%5E1.8-blue)](https://www.terraform.io)
+[![Terraform Version](https://img.shields.io/badge/terraform-%5E1.11-blue)](https://www.terraform.io)
 
 # Network-as-Code - Simple example for Catalyst SD-WAN
 
